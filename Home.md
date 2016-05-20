@@ -16,7 +16,7 @@ XcalableMP（XMP）仕様書は[PCクラスタコンソーシアム](http://www.
 
 1. [Issueのページ](https://github.com/XcalableMP/Specification/issues)を開く
 2. 「New Issue」をクリックし，仕様案を作成する
-3.「Labels」の中の「1.紹介」を選択し，「Submit new issue」をクリックする
+3. 「Labels」の中の「1.紹介」を選択し，「Submit new issue」をクリックする
 
 ## 仕様案の取り下げ方
 上記の状態の「5. 中断」に遷移させたい場合，Issueのリプライのページの「Close Issue」をクリックする
