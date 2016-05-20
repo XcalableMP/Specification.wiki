@@ -27,6 +27,6 @@ Issueのリプライのページの「Close Issue」をクリックする．
 * 既存の仕様案を更新したい場合，その仕様案の担当者は該当のIssueに対してリプライする
 
 ## XMP規格部会当日に行うこと
-[Issueのページ](https://github.com/XcalableMP/Specification/issues)の各仕様案について議論し，その仕様案の状態を進めるか保持するかを決定する．
+[Issueのページ](https://github.com/XcalableMP/Specification/issues)の各仕様案について議論し，その仕様案の状態を進めるかどうかを決定する．
 
 「2.提案」から「3.承認」に移行する際は，そのXMP規格部会に参加していて投票権を持っている人により投票を行い，過半数を得た場合に「3.承認」に移行できる．投票は[コンソーシアム法人メンバ](http://www.pccluster.org/ja/consortium/consortium-members.html)が行うことができ，その投票数は各メンバの口数と同じである．
