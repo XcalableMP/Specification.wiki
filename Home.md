@@ -18,9 +18,6 @@ XcalableMP（XMP）仕様書は[PCクラスタコンソーシアム](http://www.
 2. 「New Issue」をクリックし，仕様案を記述する
 3. 「Labels」の中の「1.紹介」を選択し，「Submit new issue」をクリックする
 
-## 仕様案の取り下げ方
-Issueのリプライのページの「Close Issue」をクリックする．
-
 # XMP規格部会の進め方
 ## XMP規格部会前日までに行うこと
 * 新しい仕様を提案したい場合は，上記の手順でIssueを作成する
@@ -30,3 +27,5 @@ Issueのリプライのページの「Close Issue」をクリックする．
 [Issueのページ](https://github.com/XcalableMP/Specification/issues)の各仕様案について議論し，その仕様案の状態を進めるかどうかを決定する．
 
 「2.提案」から「3.承認」に移行する際は，そのXMP規格部会に参加していて投票権を持っている人により投票を行い，過半数を得た場合に「3.承認」に移行できる．投票は[PCクラスタコンソーシアム法人メンバ](http://www.pccluster.org/ja/consortium/consortium-members.html)が行うことができ，その投票数は各メンバの口数と同じである．
+
+「4.完了」もしくは「5.中断」に移行する際は，各Issueのリプライのページにおいて，それぞれのラベルを選択してから「Close Issue」をクリックする．
