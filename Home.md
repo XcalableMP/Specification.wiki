@@ -15,7 +15,7 @@ XcalableMP（XMP）仕様書は[PCクラスタコンソーシアム](http://www.
 仕様案の作成にはGitHubのアカウントが必要である．そのため，まずGitHubにアカウントを作成し，そのアカウントを管理者（中尾）に連絡する．
 
 1. [Issueのページ](https://github.com/XcalableMP/Specification/issues)を開く
-2. 「New Issue」をクリックし，仕様案を作成する
+2. 「New Issue」をクリックし，仕様案を記述する
 3. 「Labels」の中の「1.紹介」を選択し，「Submit new issue」をクリックする
 
 ## 仕様案の取り下げ方
