@@ -30,3 +30,6 @@ XcalableMP（XMP）仕様書は[PCクラスタコンソーシアム](http://www.
 - 仕様案の状態を「2.提案」から「3.承認」に移行する際は，そのXMP規格部会に参加していて投票権を持っている人により投票を行い，過半数を得た場合に「3.承認」に移行できる．投票は[PCクラスタコンソーシアム法人メンバ](http://www.pccluster.org/ja/consortium/consortium-members.html)が行うことができ，その投票数は各メンバの口数と同じである
 - 仕様案の状態を「4.完了」もしくは「5.中断」に移行する際は，各Issueのリプライのページにおいて，それぞれのラベルを選択してから「Close Issue」をクリックする
 - ある仕様案の内容が重要かつ緊急の場合は，状態に「最優先」のラベルを付加する
+
+# その他
+リポジトリやIssueに変更があった場合、XMP-WGメーリングリストとGitHubで登録してあるメールの2つが届く場合がある。GitHubに登録してある方からの連絡を止めるには、[自分のアカウントのSettings -> Notifications](https://github.com/settings/notifications)で「Watching」の「Email」のチェックを外す。
