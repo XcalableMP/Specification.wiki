@@ -2,7 +2,9 @@
 XcalableMP（XMP）仕様書は[PCクラスタコンソーシアム](http://www.pccluster.org/ja/)のXMP規格部会で決定している．XMP規格部会では，XMP仕様書に取り入れる（もしくは廃止される）仕様案について議論しており，その内容は[Issueのページ](https://github.com/XcalableMP/Specification/issues)に記載している．
 
 下記に述べる仕様案（Issue）の作成にはGitHubのアカウントと本リポジトリとの紐付け作業が必要になる．GitHubにアカウントを作成した後，そのアカウントを管理者（中尾）に連絡してください．紐付け作業を行うと，リポジトリやIssueに変更があった場合に，その変更点がメールで通知されるようにもなる．
+
 なお，GitHubのアカウントがある場合で，紐付け作業は行って欲しくないが変更時のメールを受け取りたい場合は，[リポジトリのページ](https://github.com/omni-compiler/omni-compiler)の右上にある「Watch」をクリックすれば良い．
+ただし，この場合は仕様案（Issue）の作成は行うことはできない．
 
 # 仕様案について
 ## 仕様案の状態
